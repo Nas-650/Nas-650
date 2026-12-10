@@ -2,7 +2,7 @@
  "login": "Nas-650",
  "sample": false,
  "createdAt": "2021-11-14T14:55:51Z",
- "publicRepos": 23,
+ "publicRepos": 24,
  "followers": 0,
  "stars": 0,
  "languages": [
@@ -83,19 +83,20 @@
    "language": "TypeScript"
   }
  ],
- "pinned": [],
+ "pinned": [
+  {
+   "name": "homiyaa-store",
+   "description": "",
+   "url": "https://github.com/Nas-650/homiyaa-store",
+   "homepage": "",
+   "stars": 0,
+   "language": "TypeScript",
+   "languageColor": "#3178c6"
+  }
+ ],
  "calendar": {
-  "total": 323,
+  "total": 321,
   "weeks": [
-   [
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
    [
     0,
     0,
@@ -559,12 +560,21 @@
     0,
     0,
     0,
-    null,
-    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
     null,
     null
    ]
   ]
  },
- "fetchedAt": "2026-12-01T18:25:08.619Z"
+ "fetchedAt": "2026-12-10T13:06:12.512Z"
 }
