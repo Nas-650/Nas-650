@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="44" viewBox="0 0 824 44" role="img" aria-label="04 — Lately">
+<title>04 — Lately</title>
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}.mono{font-family:'SF Mono', SFMono-Regular, ui-monospace, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.text{fill:#E6EDF3}.muted{fill:#9198A1}.faint{fill:#6E7681}.accent{fill:#2DD4BF}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text x="0" y="27" class="mono" font-size="13" font-weight="600"><tspan class="accent">04</tspan><tspan class="faint" dx="10">/</tspan><tspan class="text" dx="10" letter-spacing="2.5">LATELY</tspan></text>
+<line x1="121.2" y1="22.5" x2="671.2" y2="22.5" stroke="#3D444D"/>
+<text x="824" y="27" class="mono faint" font-size="12" text-anchor="end">// live from GitHub</text>
+</svg>

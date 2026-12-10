@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="36" viewBox="0 0 111 36" role="img" aria-label="Email">
+<title>Email</title>
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}.mono{font-family:'SF Mono', SFMono-Regular, ui-monospace, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.text{fill:#1F2328}.muted{fill:#59636E}.faint{fill:#818B98}.accent{fill:#0F766E}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="110" height="35" rx="8" fill="#F6F8FA" stroke="#D1D9E0"/>
+<g stroke="#1F2328" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="13" width="14" height="10" rx="2"/><path d="M15.5 14L22 19L28.5 14"/></g>
+<text x="39" y="22.5" class="sans text" font-size="13" font-weight="600">Email</text>
+<text x="97" y="22.5" class="sans muted" font-size="12" text-anchor="end">↗</text>
+</svg>

@@ -1,0 +1,92 @@
+{
+  "_readme": "Edit this file, then run: node build.mjs  ·  A * after a toolbox item highlights it  ·  After adding a new tool, run: node build.mjs --icons  ·  Leave \"projects\" empty to show your pinned (or most-starred) repos automatically, or fill it using the _projectExample shape (\"stacks\" are the codes from \"stages\", main one first; \"stack\" is the tech, drawn as logos)",
+
+  "name": "Nas-650",
+  "username": "Nas-650",
+  "branch": "main",
+
+  "role": "Senior Software Engineer",
+  "tagline": "I build commerce, content and AI systems that grow revenue — and then run themselves.",
+  "location": "Remote · Worldwide",
+  "status": "Open to new projects",
+
+  "links": [
+    { "label": "Website", "icon": "globe", "url": "https://nas650.com" },
+    { "label": "Email",   "icon": "mail",  "url": "mailto:peyusha.nunes0311@nas650.com" }
+  ],
+
+  "stages": [
+    { "stage": "Attract", "nodes": [
+      { "code": "SEO", "title": "SEO", "desc": "Technical SEO, Core Web Vitals and structured data that compound.",
+        "tools": ["Next.js", "Lighthouse", "Google Search Console", "Google Analytics"] },
+      { "code": "CMS", "title": "CMS", "desc": "Headless and custom CMS builds editors actually enjoy using.",
+        "tools": ["WordPress", "Strapi", "Sanity", "Contentful"] }
+    ] },
+    { "stage": "Convert", "nodes": [
+      { "code": "ECOM", "title": "Ecommerce", "desc": "Storefronts, checkout and payments engineered to convert.",
+        "tools": ["Shopify", "BigCommerce", "Stripe", "PayPal"] },
+      { "code": "APP", "title": "Mobile Apps", "desc": "iOS and Android apps, offline-first and shipped on schedule.",
+        "tools": ["React Native", "Flutter", "Swift", "Kotlin"] }
+    ] },
+    { "stage": "Operate", "nodes": [
+      { "code": "RESTO", "title": "Restaurant Tech", "desc": "Online ordering, POS sync, reservations and loyalty programs.",
+        "tools": ["Square", "Uber Eats", "Twilio", "Google Maps"] },
+      { "code": "SAAS", "title": "SaaS Platforms", "desc": "Multi-tenant products with auth, billing and dashboards.",
+        "tools": ["Next.js", "PostgreSQL", "Redis", "Docker"] }
+    ] },
+    { "stage": "Automate", "nodes": [
+      { "code": "AI", "title": "AI Products", "desc": "LLM features, RAG and agents with guardrails and evals.",
+        "tools": ["OpenAI", "Claude", "LangChain", "Hugging Face"] },
+      { "code": "AUTO", "title": "Automation", "desc": "Workflows and integrations that remove manual busywork.",
+        "tools": ["n8n", "Zapier", "Make", "Python"] }
+    ] }
+  ],
+
+  "projects": [
+    { "name": "Homiyaa Store", "stacks": ["ECOM", "SEO"],
+      "description": "Client store built solo: React + Supabase with live order tracking, an admin dashboard, order emails and a sitemap verified in Search Console.",
+      "stack": ["React", "TypeScript", "Supabase", "Vite", "Vercel"],
+      "url": "https://github.com/Nas-650/homiyaa-store", "demo": "https://www.homiyaa.store" },
+    { "name": "Headless Shopify Storefront", "stacks": ["CMS", "ECOM"],
+      "description": "Next.js App Router storefront that uses Shopify purely as a headless CMS via the Storefront API, with typed GraphQL codegen and Apollo caching.",
+      "stack": ["Next.js", "Shopify", "GraphQL", "Apollo", "Vercel"],
+      "url": "https://github.com/Nas-650/nextjs-shopify-ecom-demo" },
+    { "name": "Shopify Product Reels", "stacks": ["ECOM"],
+      "description": "Reels-style vertical video feed for Shopify stores. Videos load from a product metafield and every clip links straight to its product.",
+      "stack": ["Shopify", "Liquid", "CSS3"],
+      "url": "https://github.com/Nas-650/Shopify-Product-Reels" },
+    { "name": "E-Restaurant Mobile App", "stacks": ["APP", "RESTO"],
+      "description": "Food-ordering app for Android and iOS: find restaurants by city through the Yelp API, fill a Redux cart and save orders to Firebase.",
+      "stack": ["React Native", "Expo", "Redux", "Firebase"],
+      "url": "https://github.com/Nas-650/E-Restaurant" },
+    { "name": "Coffee Shop Website", "stacks": ["RESTO", "CMS"],
+      "description": "Custom WordPress theme for a café: home sections for coffees, about, blog and contact, plus News and Offers post types edited through ACF.",
+      "stack": ["WordPress", "PHP", "JavaScript", "CSS3"],
+      "url": "https://github.com/Nas-650/coffee" },
+    { "name": "AI Call-Center Dashboard", "stacks": ["SAAS", "AI"],
+      "description": "Next.js dashboard for AI phone agents: Retell voice calls, Twilio telephony, OpenAI chat over a client knowledge base, sales and PDF proposals.",
+      "stack": ["Next.js", "Supabase", "OpenAI", "Twilio", "Retell"],
+      "url": "https://github.com/Nas-650/dashboard-call-center-ai-agent" },
+    { "name": "AI-RAN Lab on DGX Spark", "stacks": ["AI"],
+      "description": "Bring-up runbooks and scripts for NVIDIA Aerial and Sionna AI-RAN workloads on a DGX Spark (GB10): what runs today, what doesn't, and why.",
+      "stack": ["NVIDIA", "Python", "TensorFlow", "Docker", "Bash"],
+      "url": "https://github.com/Nas-650/ai-ran-dgx-spark" },
+    { "name": "Web Screenshot Automation", "stacks": ["AUTO"],
+      "description": "Node.js job that re-captures failed page screenshots through the Firecrawl API: reads URLs from CSV, files images by domain and logs every run.",
+      "stack": ["Node.js", "JavaScript", "Firecrawl"],
+      "url": "https://github.com/Nas-650/web-screenshot-automation" }
+  ],
+  "_projectExample": {
+    "name": "Storefront Kit", "stacks": ["ECOM", "SEO"],
+    "description": "One or two sentences on what it does and why it matters (about 140 characters fills the card).",
+    "stack": ["Next.js", "Shopify", "Stripe"],
+    "url": "https://github.com/you/storefront-kit", "demo": "https://storefront.example.com"
+  },
+
+  "toolbox": {
+    "Frontend":  ["TypeScript*", "React", "Next.js*", "Tailwind CSS", "Alpine.js"],
+    "Backend":   ["Node.js*", "Python", "PHP", "PostgreSQL", "Redis"],
+    "Mobile":    ["React Native*", "Flutter"],
+    "Platforms": ["Shopify*", "Liquid", "WordPress", "Stripe", "OpenAI", "n8n"]
+  }
+}
