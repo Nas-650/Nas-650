@@ -2,32 +2,37 @@
  "login": "Nas-650",
  "sample": false,
  "createdAt": "2021-11-14T14:55:51Z",
- "publicRepos": 24,
- "followers": 0,
- "stars": 0,
+ "publicRepos": 25,
+ "followers": 6,
+ "stars": 1,
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.25
-  },
-  {
-   "name": "Python",
-   "share": 0.2
+   "share": 0.23809523809523808
   },
   {
    "name": "TypeScript",
-   "share": 0.15
+   "share": 0.19047619047619047
+  },
+  {
+   "name": "Python",
+   "share": 0.19047619047619047
   },
   {
    "name": "PHP",
-   "share": 0.15
+   "share": 0.14285714285714285
   },
   {
    "name": "Other",
-   "share": 0.25
+   "share": 0.23809523809523808
   }
  ],
  "latest": [
+  {
+   "name": "Odoo-AI-Agent",
+   "url": "https://github.com/Nas-650/Odoo-AI-Agent",
+   "pushedAt": "2026-12-11T11:27:14Z"
+  },
   {
    "name": "E-Restaurant",
    "url": "https://github.com/Nas-650/E-Restaurant",
@@ -42,14 +47,17 @@
    "name": "dashboard-call-center-ai-agent",
    "url": "https://github.com/Nas-650/dashboard-call-center-ai-agent",
    "pushedAt": "2026-11-20T15:47:46Z"
-  },
-  {
-   "name": "shopware-frontends-headless-cms-integration",
-   "url": "https://github.com/Nas-650/shopware-frontends-headless-cms-integration",
-   "pushedAt": "2026-11-20T15:43:48Z"
   }
  ],
  "top": [
+  {
+   "name": "shopware-frontends-headless-cms-integration",
+   "description": "",
+   "url": "https://github.com/Nas-650/shopware-frontends-headless-cms-integration",
+   "homepage": "",
+   "stars": 1,
+   "language": "Vue"
+  },
   {
    "name": "wordpress-gitlab-ci",
    "description": "Demonstrates how to auto-deploy a WordPress site using GitLab CI/CD.  Deployments are handled over SSH.",
@@ -67,23 +75,24 @@
    "language": "Python"
   },
   {
-   "name": "E-Restaurant",
+   "name": "Odoo-AI-Agent",
    "description": "",
-   "url": "https://github.com/Nas-650/E-Restaurant",
-   "homepage": "",
-   "stars": 0,
-   "language": "JavaScript"
-  },
-  {
-   "name": "homiyaa-store",
-   "description": "",
-   "url": "https://github.com/Nas-650/homiyaa-store",
+   "url": "https://github.com/Nas-650/Odoo-AI-Agent",
    "homepage": "",
    "stars": 0,
    "language": "TypeScript"
   }
  ],
  "pinned": [
+  {
+   "name": "CustomAiAssistant",
+   "description": "Make your own Al Assistant and use it for automating any tasks",
+   "url": "https://github.com/Nas-650/CustomAiAssistant",
+   "homepage": "",
+   "stars": 0,
+   "language": "Python",
+   "languageColor": "#3572A5"
+  },
   {
    "name": "homiyaa-store",
    "description": "",
@@ -95,7 +104,7 @@
   }
  ],
  "calendar": {
-  "total": 321,
+  "total": 659,
   "weeks": [
    [
     0,
@@ -174,41 +183,32 @@
     0,
     0,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
     0,
     0
    ],
    [
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
     0,
     0,
     0,
     0
    ],
    [
+    1,
+    1,
     0,
     0,
-    0,
-    0,
-    0,
+    1,
     0,
     0
    ],
    [
+    1,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0,
@@ -216,6 +216,15 @@
    ],
    [
     0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
     0,
     0,
     0,
@@ -225,8 +234,8 @@
    ],
    [
     0,
-    0,
-    0,
+    1,
+    1,
     0,
     1,
     2,
@@ -242,16 +251,16 @@
     1
    ],
    [
+    1,
+    1,
+    1,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1,
+    1,
+    1
    ],
    [
-    0,
+    1,
     0,
     0,
     0,
@@ -260,55 +269,28 @@
     0
    ],
    [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
     0
    ],
    [
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
     0,
     2,
     1,
-    0
+    1
    ],
    [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
     0,
     1,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
+    1,
     1,
     0,
     0
@@ -316,25 +298,52 @@
    [
     0,
     0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
     0,
     0,
     0,
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    1,
     1,
     3
    ],
    [
+    2,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1,
+    1,
+    1,
+    1,
+    1
    ],
    [
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
     4,
     1,
     1,
@@ -343,41 +352,41 @@
    [
     1,
     1,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
     0
    ],
    [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    2,
+    1,
+    1,
     0
    ],
    [
-    0,
+    1,
+    1,
     0,
     0,
     1,
     0,
-    0,
     0
    ],
    [
-    0,
-    0,
-    0,
-    0,
     1,
-    0,
-    0
-   ],
-   [
-    0,
     0,
     0,
     0,
@@ -387,7 +396,7 @@
    ],
    [
     2,
-    0,
+    1,
     0,
     0,
     0,
@@ -399,24 +408,24 @@
     2,
     1,
     1,
-    0,
-    0,
+    1,
+    1,
     0
    ],
    [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
+    1,
     0
    ],
    [
+    1,
     0,
-    0,
-    0,
-    0,
+    1,
+    1,
     0,
     0,
     0
@@ -433,64 +442,19 @@
    [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
+    1,
     0,
     0,
     0,
     0
    ],
    [
+    1,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
     0
    ],
    [
@@ -515,6 +479,33 @@
     0,
     1,
     0,
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
     0,
     0,
     0,
@@ -524,8 +515,26 @@
     0,
     0,
     0,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
     0,
     0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
     0,
     0
    ],
@@ -571,10 +580,10 @@
     0,
     0,
     1,
-    null,
+    1,
     null
    ]
   ]
  },
- "fetchedAt": "2026-12-10T13:06:12.512Z"
+ "fetchedAt": "2026-12-11T19:43:56.837Z"
 }
