@@ -383,7 +383,7 @@
 <rect x="383.02" y="118.94" width="5.38" height="5.38" rx="1.4" fill="#E6EAEF"/>
 <rect x="383.02" y="125.92" width="5.38" height="5.38" rx="1.4" fill="#0F766E" fill-opacity="0.3"/>
 <rect x="383.02" y="132.91" width="5.38" height="5.38" rx="1.4" fill="#0F766E" fill-opacity="0.3"/>
-
+<rect x="383.02" y="139.89" width="5.38" height="5.38" rx="1.4" fill="#E6EAEF"/>
 <rect class="scan" x="19" y="95" width="7.38" height="52.87" rx="2" fill="#0F766E" fill-opacity=".22"/>
 <text x="20" y="182" class="mono muted" font-size="11">longest streak <tspan class="text">30d</tspan>  ·  current <tspan class="text">2d</tspan>  ·  busiest <tspan class="text">Thu</tspan></text>
 </svg>
