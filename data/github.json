@@ -2,32 +2,37 @@
  "login": "Nas-650",
  "sample": false,
  "createdAt": "2021-11-14T14:55:51Z",
- "publicRepos": 25,
+ "publicRepos": 26,
  "followers": 6,
  "stars": 1,
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.23809523809523808
+   "share": 0.2727272727272727
   },
   {
    "name": "TypeScript",
-   "share": 0.19047619047619047
+   "share": 0.18181818181818182
   },
   {
    "name": "Python",
-   "share": 0.19047619047619047
+   "share": 0.18181818181818182
   },
   {
    "name": "PHP",
-   "share": 0.14285714285714285
+   "share": 0.13636363636363635
   },
   {
    "name": "Other",
-   "share": 0.23809523809523808
+   "share": 0.22727272727272727
   }
  ],
  "latest": [
+  {
+   "name": "React-Native-Food-Ordering-App",
+   "url": "https://github.com/Nas-650/React-Native-Food-Ordering-App",
+   "pushedAt": "2026-12-16T16:48:09Z"
+  },
   {
    "name": "Odoo-AI-Agent",
    "url": "https://github.com/Nas-650/Odoo-AI-Agent",
@@ -42,11 +47,6 @@
    "name": "homiyaa-store",
    "url": "https://github.com/Nas-650/homiyaa-store",
    "pushedAt": "2026-11-24T18:58:25Z"
-  },
-  {
-   "name": "dashboard-call-center-ai-agent",
-   "url": "https://github.com/Nas-650/dashboard-call-center-ai-agent",
-   "pushedAt": "2026-11-20T15:47:46Z"
   }
  ],
  "top": [
@@ -75,12 +75,12 @@
    "language": "Python"
   },
   {
-   "name": "Odoo-AI-Agent",
+   "name": "React-Native-Food-Ordering-App",
    "description": "",
-   "url": "https://github.com/Nas-650/Odoo-AI-Agent",
+   "url": "https://github.com/Nas-650/React-Native-Food-Ordering-App",
    "homepage": "",
    "stars": 0,
-   "language": "TypeScript"
+   "language": "JavaScript"
   }
  ],
  "pinned": [
@@ -104,7 +104,7 @@
   }
  ],
  "calendar": {
-  "total": 650,
+  "total": 651,
   "weeks": [
    [
     0,
@@ -578,12 +578,12 @@
     0,
     0,
     0,
+    1,
     0,
-    null,
     null,
     null
    ]
   ]
  },
- "fetchedAt": "2026-12-16T14:30:02.422Z"
+ "fetchedAt": "2026-12-17T09:58:16.976Z"
 }
