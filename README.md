@@ -61,6 +61,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Nas-650"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-contributions-light.svg"><img src="assets/lately-contributions-light.svg" alt="651 contributions in the last year. Longest streak 30 days, current streak 1 days, busiest on Thursdays." width="410"></picture></a>
+<a href="https://github.com/Nas-650"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-contributions-light.svg"><img src="assets/lately-contributions-light.svg" alt="651 contributions in the last year. Longest streak 30 days, current streak 0 days, busiest on Thursdays." width="410"></picture></a>
 <a href="https://github.com/Nas-650?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-languages-light.svg"><img src="assets/lately-languages-light.svg" alt="Most used languages: JavaScript 27%, TypeScript 18%, Python 18%, PHP 14%, Other 23%. Latest pushes: React-Native-Food-Ordering-App, Odoo-AI-Agent, E-Restaurant, homiyaa-store." width="410"></picture></a>
 </p>
