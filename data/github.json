@@ -2,32 +2,42 @@
  "login": "Nas-650",
  "sample": false,
  "createdAt": "2021-11-14T14:55:51Z",
- "publicRepos": 26,
+ "publicRepos": 28,
  "followers": 6,
  "stars": 1,
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.2727272727272727
+   "share": 0.2916666666666667
   },
   {
    "name": "TypeScript",
-   "share": 0.18181818181818182
+   "share": 0.16666666666666666
   },
   {
    "name": "Python",
-   "share": 0.18181818181818182
+   "share": 0.16666666666666666
   },
   {
    "name": "PHP",
-   "share": 0.13636363636363635
+   "share": 0.125
   },
   {
    "name": "Other",
-   "share": 0.22727272727272727
+   "share": 0.25
   }
  ],
  "latest": [
+  {
+   "name": "Patient-care-automation-system",
+   "url": "https://github.com/Nas-650/Patient-care-automation-system",
+   "pushedAt": "2026-12-22T16:02:02Z"
+  },
+  {
+   "name": "Hinge-API-Automation-System",
+   "url": "https://github.com/Nas-650/Hinge-API-Automation-System",
+   "pushedAt": "2026-12-22T15:52:47Z"
+  },
   {
    "name": "React-Native-Food-Ordering-App",
    "url": "https://github.com/Nas-650/React-Native-Food-Ordering-App",
@@ -37,16 +47,6 @@
    "name": "Odoo-AI-Agent",
    "url": "https://github.com/Nas-650/Odoo-AI-Agent",
    "pushedAt": "2026-12-11T11:27:14Z"
-  },
-  {
-   "name": "E-Restaurant",
-   "url": "https://github.com/Nas-650/E-Restaurant",
-   "pushedAt": "2026-11-26T17:58:52Z"
-  },
-  {
-   "name": "homiyaa-store",
-   "url": "https://github.com/Nas-650/homiyaa-store",
-   "pushedAt": "2026-11-24T18:58:25Z"
   }
  ],
  "top": [
@@ -75,12 +75,12 @@
    "language": "Python"
   },
   {
-   "name": "React-Native-Food-Ordering-App",
+   "name": "Patient-care-automation-system",
    "description": "",
-   "url": "https://github.com/Nas-650/React-Native-Food-Ordering-App",
+   "url": "https://github.com/Nas-650/Patient-care-automation-system",
    "homepage": "",
    "stars": 0,
-   "language": "JavaScript"
+   "language": "PLpgSQL"
   }
  ],
  "pinned": [
@@ -104,7 +104,7 @@
   }
  ],
  "calendar": {
-  "total": 651,
+  "total": 653,
   "weeks": [
    [
     0,
@@ -577,13 +577,13 @@
    [
     0,
     0,
+    1,
     0,
-    null,
     null,
     null,
     null
    ]
   ]
  },
- "fetchedAt": "2026-12-22T10:23:03.529Z"
+ "fetchedAt": "2026-12-23T10:15:49.486Z"
 }

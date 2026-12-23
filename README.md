@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-<a href="https://github.com/Nas-650?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-identity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-identity-light.svg"><img src="assets/hero-identity-light.svg" alt="Nas-650 — Senior Software Engineer. I build commerce, content and AI systems that grow revenue — and then run themselves. On GitHub since 2021, 26 public repositories, 651 contributions in the last year." width="520"></picture></a>
+<a href="https://github.com/Nas-650?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-identity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-identity-light.svg"><img src="assets/hero-identity-light.svg" alt="Nas-650 — Senior Software Engineer. I build commerce, content and AI systems that grow revenue — and then run themselves. On GitHub since 2021, 28 public repositories, 653 contributions in the last year." width="520"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-radar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-radar-light.svg"><img src="assets/hero-radar-light.svg" alt="Radar of what I build: SEO, ECOM, RESTO, AI, CMS, APP, SAAS, AUTO" width="296"></picture>
 </p>
 
@@ -61,6 +61,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Nas-650"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-contributions-light.svg"><img src="assets/lately-contributions-light.svg" alt="651 contributions in the last year. Longest streak 30 days, current streak 0 days, busiest on Thursdays." width="410"></picture></a>
-<a href="https://github.com/Nas-650?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-languages-light.svg"><img src="assets/lately-languages-light.svg" alt="Most used languages: JavaScript 27%, TypeScript 18%, Python 18%, PHP 14%, Other 23%. Latest pushes: React-Native-Food-Ordering-App, Odoo-AI-Agent, E-Restaurant, homiyaa-store." width="410"></picture></a>
+<a href="https://github.com/Nas-650"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-contributions-light.svg"><img src="assets/lately-contributions-light.svg" alt="653 contributions in the last year. Longest streak 30 days, current streak 1 days, busiest on Thursdays." width="410"></picture></a>
+<a href="https://github.com/Nas-650?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lately-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lately-languages-light.svg"><img src="assets/lately-languages-light.svg" alt="Most used languages: JavaScript 29%, TypeScript 17%, Python 17%, PHP 13%, Other 25%. Latest pushes: Patient-care-automation-system, Hinge-API-Automation-System, React-Native-Food-Ordering-App, Odoo-AI-Agent." width="410"></picture></a>
 </p>
